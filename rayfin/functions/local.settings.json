@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AZURE_FUNCTIONS_ENVIRONMENT": "Development",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "IsLocal": true,
+    "LAKEHOUSE_ITEM_ID": "d708b5e6-21ec-41c5-b4e9-c0a75f660932",
+    "WORKSPACE_ID": "b56a1753-4adf-4cef-9a08-40b7d95d6527",
+    "PIPELINE_ITEM_ID": "<your-pipeline-item-id>"
+  }
+}

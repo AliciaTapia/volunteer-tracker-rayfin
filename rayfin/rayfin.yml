@@ -1,0 +1,34 @@
+id: volunteerdemo2
+name: VolunteerDemo2
+version: 1.0.0
+services:
+  auth:
+    enabled: true
+    fabric:
+      enabled: true
+    password:
+      enabled: true
+    allowedRedirectUris:
+      - http://localhost:5173
+      - https://swift-pearl-e3a3f9b414-westus2.webapp.fabricapps.net
+      - https://slim-ferry-430453549c-westus.webapp.fabricapps.net
+  data:
+    enabled: true
+    dialect: mssql
+  staticHosting:
+    enabled: true
+    folder: dist
+    buildCommand: npm run build:fabric
+    indexDocument: index.html
+  storage:
+    enabled: false
+  functions:
+    enabled: false
+connectors:
+  - name: volunteers
+    type: fabric-lakehouse
+    config:
+      workspaceId: b56a1753-4adf-4cef-9a08-40b7d95d6527
+      itemId: d708b5e6-21ec-41c5-b4e9-c0a75f660932
+    auth:
+      type: delegated

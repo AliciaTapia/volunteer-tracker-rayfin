@@ -1,0 +1,17 @@
+{
+  "name": "volunteer-demo2-functions",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/function_app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@microsoft/fabric-user-data-functions": "^1.34.0-alpha.1272"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
